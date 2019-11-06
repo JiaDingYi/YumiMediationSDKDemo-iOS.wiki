@@ -13,8 +13,8 @@
 - (void)viewDidLoad {
   [super viewDidLoad];
   self.yumiInterstitial =  [[YumiMediationInterstitial alloc] initWithPlacementID:@"Your PlacementID"
-                                                                        channelID:@"Your channelID"
-                                                                        versionID:@"Your versionID"];
+                                                                        channelID:@"Your ChannelID"
+                                                                        versionID:@"Your VersionID"];
   self.yumiInterstitial.delegate = self;
 }
 @end
