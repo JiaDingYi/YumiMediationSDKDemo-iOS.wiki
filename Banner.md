@@ -8,7 +8,7 @@
 @property (nonatomic) YumiMediationBannerView *yumiBanner;
 @end    
 @implementation ViewController
-//init yumiBanner
+//init Yumi Banner View
 //if you implement the method `loadAd:`,the banner placement will auto refresh.You don't need to call this method repeatedly.
 //if you don't want to auto refresh banner,You can implement the method `disableAutoRefresh`.
 - (void)viewDidLoad 
@@ -26,7 +26,7 @@
 @end
 ```
 
-## Set banner size
+## Set Banner Size
 ```objective-c
 /// Represents the fixed banner ad size
 typedef NS_ENUM(NSUInteger,YumiMediationAdViewBannerSize) 
@@ -68,7 +68,7 @@ typedef NS_ENUM(NSUInteger,YumiMediationAdViewBannerSize)
 
 ## Delegate implementation 
 ```objective-c
-  //implement yumiBanner delegate
+  //implement Yumi Banner delegate
   - (void)yumiMediationBannerViewDidLoad:(YumiMediationBannerView *)adView{
     NSLog(@"adViewDidReceiveAd");
   }
