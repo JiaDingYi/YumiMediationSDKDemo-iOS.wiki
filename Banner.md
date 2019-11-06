@@ -97,4 +97,6 @@ You are supported to get size of YumiMediationBannerView by the following method
   *non self-adaptation mode* 	  	  
 
   ![zsy](resources/zsy.png)
-  *self-adaptation mode*	
+  *self-adaptation mode*
+
+  
