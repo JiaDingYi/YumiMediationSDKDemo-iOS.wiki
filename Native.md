@@ -137,30 +137,39 @@ Because native express ads need to be registered for rendering time, please show
 ## YumiMediationNativeAdConfiguration
 YumiMediationNativeAdConfiguration is the last parameter when init YumiMediationNativeAd.
 - `disableImageLoading` 
+
 Image assets for native ads are returned via instances of `YumiMediationNativeAdImage`, which contains `image`,`ratios` and `imageURL` properties. If disableImageLoading is set to false, which is the default (NO in Objective-C), the SDK will fetch image assets automatically and populate both the image and the imageURL properties for you. If it's set to true (or YES in Objective-C), the SDK will only populate imageURL, allowing you to download the actual images at your discretion.
   
 - `preferredAdChoicesPosition`
+
 You can use this property to specify where the AdChoicesView should be placed. Default is `YumiMediationAdChoicesPositionTopRightCorner`
   
 - `preferredAdAttributionPosition` 
+
 You can use this property to specify where the Ad text view should be placed. Default is `YumiMediationAdViewPositionTopLeftCorner`
   
 - `preferredAdAttributionText`
+
 You can use this property to specify the Ad text. Default is `Ad`.
   
 - `preferredAdAttributionTextColor`
+
 You can use this property to specify the Ad text color. Default is `white`.
 
 - `preferredAdAttributionTextBackgroundColor` 
+
 You can use this property to specify the Ad text background color. Default is `gray`.
 
 - `preferredAdAttributionTextFont`
+
 You can use this property to specify the Ad text font size. Default is `10`.
   
 - `hideAdAttribution`
+
 You can use this property to hide the Ad text. Default is display.
   
 - `expressAdSize`
+
 You can use this property to set express ad size. Default is nil.
 
 ## Delegate Implementation
