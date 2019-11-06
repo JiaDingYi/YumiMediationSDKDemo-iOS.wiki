@@ -21,4 +21,4 @@
 ## [Tools and Debugging](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Debugging)
 - [Mediation Test Suite](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Debugging#Mediation-Test-Suite)
 - [Test ID](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Debugging#Test-ID)
-- [Q&A](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Debugging#Q&A)
+- [Q&A](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Debugging#QA)
