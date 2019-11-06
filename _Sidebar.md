@@ -8,7 +8,7 @@
 
 ## Ad Formats
 - [Banner](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Banner)
-- [Interstitial]()
+- [Interstitial](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Interstitial)
 - [Rewarded Video]()
 - [Native]()
 - [Splash]()
