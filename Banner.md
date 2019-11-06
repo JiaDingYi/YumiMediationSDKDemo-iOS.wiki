@@ -93,9 +93,9 @@ You are supported to get size of YumiMediationBannerView by the following method
   - (CGSize)fetchBannerAdSize;
 ```
 
-  ![fzsy](resources/fzsy.png)
+![fzsy](resources/fzsy.png)
 *non self-adaptation mode* 	  	  
 
-  ![zsy](resources/zsy.png)
+![zsy](resources/zsy.png)
 *self-adaptation mode*
 
