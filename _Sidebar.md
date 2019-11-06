@@ -7,7 +7,7 @@
 - [Manual Download](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/ImportTheYumiSDK#Manual-Download)
 
 ## Ad Formats
-- [Banner]()
+- [Banner](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Banner)
 - [Interstitial]()
 - [Rewarded Video]()
 - [Native]()
