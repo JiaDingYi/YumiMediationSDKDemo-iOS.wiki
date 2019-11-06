@@ -19,7 +19,7 @@ Finally, open project by workspace.
 
 If you're new to CocoaPods, see their [official documentation](https://guides.cocoapods.org/using/using-cocoapods) for info on how to create and use Podfiles.
 
-## Manual download
+## Manual Download
 1. Download ([SDKDownloadPage-iOS](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/blob/master/normalDocuments/iOSDownloadPage.md)) YumiMediationSDK and third-party networks which you need.
 
 2. Add YumiMediationSDK and third-party networks to your project

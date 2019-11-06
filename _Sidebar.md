@@ -4,7 +4,7 @@
 
 ## [Import the Yumi SDK](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/ImportTheYumiSDK)
 - [CocoaPods (preferred)](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/ImportTheYumiSDK#CocoaPods-(preferred))
-- [Manual download](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/ImportTheYumiSDK#Manual-download)
+- [Manual Download](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/ImportTheYumiSDK#Manual-Download)
 
 ## Ad Formats
 - [Banner]()
