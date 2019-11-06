@@ -143,28 +143,22 @@ YumiMediationNativeAdConfiguration is the last parameter when init YumiMediation
 - `preferredAdChoicesPosition`
   You can use this property to specify where the AdChoicesView should be placed. Default is `YumiMediationAdChoicesPositionTopRightCorner`
   
-- `preferredAdAttributionPosition`
-    
+- `preferredAdAttributionPosition` 
   You can use this property to specify where the Ad text view should be placed. Default is `YumiMediationAdViewPositionTopLeftCorner`
   
 - `preferredAdAttributionText`
-    
   You can use this property to specify the Ad text. Default is `Ad`.
   
 - `preferredAdAttributionTextColor`
-    
   You can use this property to specify the Ad text color. Default is `white`.
 
 - `preferredAdAttributionTextBackgroundColor` 
-  
   You can use this property to specify the Ad text background color. Default is `gray`.
 
 - `preferredAdAttributionTextFont`
-    
   You can use this property to specify the Ad text font size. Default is `10`.
   
 - `hideAdAttribution`
-    
   You can use this property to hide the Ad text. Default is display.
   
 - `expressAdSize`
