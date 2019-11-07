@@ -23,14 +23,15 @@ If you're new to CocoaPods, see their [official documentation](https://guides.co
 1. Download ([SDKDownloadPage-iOS](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/blob/master/normalDocuments/iOSDownloadPage.md)) YumiMediationSDK and third-party networks which you need.
 
 2. Add YumiMediationSDK and third-party networks to your project
-
-<img src="resources/addFiles.png" width="280" height="320"> 
-<img src="resources/addFiles-2.png" width="500" height="400"> 
+![addFiles](resources/addFiles.png)
+![addFiles-2](resources/addFiles-2.png)
 
 3. Script configuration
-Add YUMISDKConfig according to steps as shown.
+
+   Add YUMISDKConfig according to steps as shown.
 ![ios02](resources/ios02.png) 
 
 4. Import Framework
-Import system dynamic frameworks as shown.
+
+   Import system dynamic frameworks as shown.
 ![ios06](resources/ios06.png) 
