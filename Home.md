@@ -25,4 +25,4 @@ To ensure your ads are not impacted by ATS, do the following:
 </dict>
 ```
 
-![ats_exceptions](resources/ats_exceptions.png)
+![ats_exceptions](resources/ats_exceptions1.png)
