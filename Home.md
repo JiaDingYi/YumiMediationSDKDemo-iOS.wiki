@@ -14,7 +14,7 @@ All iOS 9 and iOS 10 devices running apps built with Xcode 7 or higher that don'
 
 The following log message appears when a non-ATS compliant app attempts to serve an ad via HTTP on iOS 9 or iOS 10:
 
-App Transport Security has blocked a cleartext HTTP (http://) resource load since it is insecure. Temporary exceptions can be configured via your app's Info.plist file.
+>App Transport Security has blocked a cleartext HTTP (http://) resource load since it is insecure. Temporary exceptions can be configured via your app's Info.plist file.
 
 To ensure your ads are not impacted by ATS, do the following:
 ```xml
@@ -25,4 +25,4 @@ To ensure your ads are not impacted by ATS, do the following:
 </dict>
 ```
 
-![ats_exceptions](resources/ats_exceptions1.png)
+![ats_exceptions](resources/ats_exceptions.png)
