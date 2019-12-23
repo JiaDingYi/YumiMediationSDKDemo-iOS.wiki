@@ -1,7 +1,7 @@
 This guide is for publishers who want to monetize an iOS app with Yumi Mobile Ads SDK. 
 
 Integrating the Yumi Mobile Ads SDK into an app is the first step toward displaying ads and earning revenue. Once you've integrated the SDK, you can proceed to implement one or more of the supported ad formats.
-
+# Get Started
 ## Prerequisites
 - Use Xcode 10 or higher
 - Target iOS 8.0 or higher
