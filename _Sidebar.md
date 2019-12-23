@@ -1,6 +1,6 @@
-## [GetStarted](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Get-Started)
-- [Prerequisites](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Get-Started#Prerequisites)
-- [App Transport Security](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Get-Started#App-Transport-Security)
+## [GetStarted](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki)
+- [Prerequisites](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki#prerequisites)
+- [App Transport Security](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki#app-transport-security)
 
 ## [Import the Yumi SDK](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Import-the-Yumi-SDK)
 - [CocoaPods (preferred)](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Import-the-Yumi-SDK#CocoaPods-(preferred))
