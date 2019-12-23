@@ -1,4 +1,4 @@
-## [GetStarted](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki)
+## [GetStarted]
 - [Prerequisites](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki#prerequisites)
 - [App Transport Security](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki#app-transport-security)
 
