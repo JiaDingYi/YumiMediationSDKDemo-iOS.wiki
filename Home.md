@@ -1,24 +1,28 @@
+This guide is for publishers who want to monetize an iOS app with Yumi Mobile Ads SDK. 
 
-# YumiMediationSDK-iOS
-> This guide is for publishers who want to monetize an iOS app with Yumi Mobile Ads SDK. 
-## [GetStarted](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Get-Started)
-- [Prerequisites](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Get-Started#Prerequisites)
-- [App Transport Security](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Get-Started#App-Transport-Security)
+Integrating the Yumi Mobile Ads SDK into an app is the first step toward displaying ads and earning revenue. Once you've integrated the SDK, you can proceed to implement one or more of the supported ad formats.
 
-## [Import the Yumi SDK](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Import-the-Yumi-SDK)
-- [CocoaPods (preferred)](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Import-the-Yumi-SDK#CocoaPods-(preferred))
-- [Manual Download](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Import-the-Yumi-SDK#Manual-Download)
+## Prerequisites
+- Use Xcode 10 or higher
+- Target iOS 8.0 or higher
+- [GetDemo](https://github.com/yumimobi/YumiMediationSDKDemo-iOS.git)
 
-## Ad Formats
-- [Banner](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Banner)
-- [Interstitial](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Interstitial)
-- [Rewarded Video](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Rewarded-Video)
-- [Native](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Native)
-- [Splash](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Splash)
+## App Transport Security
+[App Transport Security (ATS)](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html) is a privacy feature introduced in iOS 9. It's enabled by default for new apps and enforces secure connections.
 
-## [GDPR](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/GDPR)
+All iOS 9 and iOS 10 devices running apps built with Xcode 7 or higher that don't disable ATS will be affected by this change. This may affect your app's integration with the Yumi Mobile Ads SDK.
 
-## [Tools and Debugging](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Tools-and-Debugging)
-- [Mediation Test Suite](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Tools-and-Debugging#Mediation-Test-Suite)
-- [Test ID](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Tools-and-Debugging#Test-ID)
-- [Q&A](https://github.com/yumimobi/YumiMediationSDKDemo-iOS/wiki/Tools-and-Debugging#QA)
+The following log message appears when a non-ATS compliant app attempts to serve an ad via HTTP on iOS 9 or iOS 10:
+
+App Transport Security has blocked a cleartext HTTP (http://) resource load since it is insecure. Temporary exceptions can be configured via your app's Info.plist file.
+
+To ensure your ads are not impacted by ATS, do the following:
+```xml
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <true/>
+</dict>
+```
+
+![ats_exceptions](resources/ats_exceptions.png)
