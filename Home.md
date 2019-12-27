@@ -4,7 +4,7 @@ Integrating the Yumi Mobile Ads SDK into an app is the first step toward display
 # Get Started
 ## Prerequisites
 - Use Xcode 10 or higher
-- Target iOS 9.0 or higher
+- Target iOS 8.0 or higher
 - [GetDemo](https://github.com/yumimobi/YumiMediationSDKDemo-iOS.git)
 
 ## App Transport Security
