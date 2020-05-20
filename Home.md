@@ -28,7 +28,7 @@ To ensure your ads are not impacted by ATS, do the following:
 ![ats_exceptions](resources/ats_exceptions.png)
 
 ## Language Setting (only for Bytedance)
-warning: 
+Warning: 
 Developers must set the supported languages ​​here, otherwise there will be problems with language display.
 
 ![](resources/language_setting.png)
