@@ -38,6 +38,7 @@ Get more informationm, please visit our official website
 | AppLovin  | yes |   |
 | Baidu  | no |   |
 | Facebook | yes | |
+| Bytedance | yes | |
 | Domob  | no |   |
 | GDT | no |   |
 | Vungle | no | setting in Vungle dashboard |
